@@ -1,0 +1,23 @@
+{
+  "name": "create-ducks-app",
+  "version": "1.0.0",
+  "description": "this is a cli used for createing next-js apps",
+  "homepage": "https://github.com/Icy-Bear/create-ducks-app#readme",
+  "bugs": {
+    "url": "https://github.com/Icy-Bear/create-ducks-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Icy-Bear/create-ducks-app.git"
+  },
+  "license": "ISC",
+  "author": "Icy-Bear",
+  "bin": {
+    "create-ducks-app": "./index.js"
+  },
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
